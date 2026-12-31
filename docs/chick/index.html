@@ -369,7 +369,7 @@ function renderRadar() {
       <svg aria-hidden="true"></svg><div class="gap">${st}<div class="small">tới EMA${n}</div></div>`;
     spark(d.querySelector("svg"), r.spark); box.appendChild(d);
   }
-  $("sList").innerHTML = V.log.length ? [...V.log].reverse().map(x => `<div class="hist"><div class="small">${dmh(x.t)}</div><div style="font-size:13.5px;overflow-wrap:anywhere">${esc(x.msg)}</div></div>`).join("")
+  $("sList").innerHTML = V.log.length ? [...V.log].reverse().map(x => `<div class="hist"><div class="small">${dmh(x.t)}</div><div style="font-size:13.5px;overflow-wrap:anywhere;white-space:pre-line">${esc(x.msg)}</div></div>`).join("")
     : `<div class="empty">Chưa có tín hiệu nào từ khi bật bot.</div>`;
 }
 function renderHist() {
